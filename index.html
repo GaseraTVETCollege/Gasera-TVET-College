@@ -1,68 +1,139 @@
-<section id="programs" style="padding: 40px 20px; max-width: 1200px; margin: auto;">
-  <h2 style="text-align: center; margin-bottom: 10px;">Sagantaalee Leenjii (9)</h2>
-  <p style="text-align: center; color: #555; margin-bottom: 30px;">Ogummaawwan qabatamaa gabaa hojiif qophaa'an</p>
+<!DOCTYPE html>
+<html lang="om">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kolleejjii BLTO Gaasaraa</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; color: #222; line-height: 1.5; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 15px 5%; background: #111; color: #fff; flex-wrap: wrap; gap: 10px; }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand img { height: 48px; width: 48px; border-radius: 50%; object-fit: cover; }
+    nav a { color: #fff; text-decoration: none; margin: 0 10px; font-weight: bold; }
+    .lang-btns button { background: #c62828; color: #fff; border: none; padding: 6px 12px; cursor: pointer; border-radius: 4px; margin-left: 5px; }
+    .lang-btns button.active { background: #fff; color: #111; font-weight: bold; }
+    .hero { background: #222; color: #fff; text-align: center; padding: 55px 20px; }
+    .btn { display: inline-block; background: #c62828; color: #fff; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 15px; border: none; cursor: pointer; }
+    section { padding: 40px 5%; max-width: 1100px; margin: auto; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card { border: 1px solid #ddd; border-radius: 8px; overflow: hidden; background: #fff; }
+    .card img { width: 100%; height: 180px; object-fit: cover; background: #eee; }
+    .card-body { padding: 15px; }
+    form { display: grid; gap: 12px; max-width: 500px; margin: auto; }
+    input, select { padding: 10px; border: 1px solid #ccc; border-radius: 4px; width: 100%; box-sizing: border-box; }
+    footer { background: #111; color: #ccc; text-align: center; padding: 20px; margin-top: 40px; }
+  </style>
+</head>
+<body>
 
-  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px;">
-    
-    <!-- 1. Crop Production -->
-    <div style="border: 1px solid #e0e0e0; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-      <img src="crop.jpg" alt="Crop Production" style="width: 100%; height: 200px; object-fit: cover;">
-      <div style="padding: 16px;">
-        <span style="font-size: 12px; color: #2e7d32; font-weight: bold;">Qonna</span>
-        <h3 style="margin: 6px 0;">Crop Production</h3>
-        <p style="color: #444; font-size: 14px;">Oomisha midhaanii, qophii lafaa, kunuunsa biqiltuu fi mala qonnaa ammayyaa.</p>
-      </div>
+<header>
+  <div class="brand">
+    <img src="logo.jpg" alt="Logo">
+    <strong data-om="Kolleejjii BLTO Gaasaraa" data-en="Gasera TVET College">Kolleejjii BLTO Gaasaraa</strong>
+  </div>
+  <nav>
+    <a href="#about" data-om="Waa'ee" data-en="About">Waa'ee</a>
+    <a href="#programs" data-om="Sagantaalee" data-en="Programs">Sagantaalee</a>
+    <a href="#register" data-om="Galmee" data-en="Register">Galmee</a>
+  </nav>
+  <div class="lang-btns">
+    <button id="btn-om" class="active" onclick="setLang('om')">Afaan Oromoo</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+  </div>
+</header>
+
+<div class="hero">
+  <h1 data-om="Ogummaan Jireenya Jijjiira" data-en="Skills Transform Lives">Ogummaan Jireenya Jijjiira</h1>
+  <p data-om="Leenjii qabatamaa bara 2009 irraa eegalee." data-en="Practical vocational training since 2009.">Leenjii qabatamaa bara 2009 irraa eegalee.</p>
+  <a href="#register" class="btn" data-om="Amma Galmaa'i" data-en="Apply Now">Amma Galmaa'i</a>
+</div>
+
+<section id="about">
+  <h2 data-om="Waa'ee Kolleejjii Keenya" data-en="About Our College">Waa'ee Kolleejjii Keenya</h2>
+  <p data-om="Dargaggootaa fi hawaasa naannoof leenjii teeknikaa fi ogummaa qulqullina qabu kennina." data-en="We provide quality technical and vocational training for youth and the community.">Dargaggootaa fi hawaasa naannoof leenjii teeknikaa fi ogummaa qulqullina qabu kennina.</p>
+</section>
+
+<section id="programs">
+  <h2 data-om="Sagantaalee Leenjii (9)" data-en="Training Programs (9)">Sagantaalee Leenjii (9)</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="crop.jpg" alt="Crop Production">
+      <div class="card-body"><h3>Crop Production</h3><p data-om="Oomisha midhaanii, qophii lafaa fi mala qonnaa ammayyaa." data-en="Modern crop farming, soil preparation, and plant care.">Oomisha midhaanii, qophii lafaa fi mala qonnaa ammayyaa.</p></div>
     </div>
-
-    <!-- 2. Animal Health -->
-    <div style="border: 1px solid #e0e0e0; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-      <img src="animal.jpg" alt="Animal Health" style="width: 100%; height: 200px; object-fit: cover;">
-      <div style="padding: 16px;">
-        <span style="font-size: 12px; color: #2e7d32; font-weight: bold;">Fayyaa Beeyladaa</span>
-        <h3 style="margin: 6px 0;">Animal Health</h3>
-        <p style="color: #444; font-size: 14px;">Eegumsa fayyaa beeyladaa, ittisa dhukkubaa fi tajaajila yaala beeyladaa.</p>
-      </div>
+    <div class="card">
+      <img src="animal.jpg" alt="Animal Health">
+      <div class="card-body"><h3>Animal Health</h3><p data-om="Eegumsa fayyaa beeyladaa fi tajaajila yaalaa." data-en="Livestock healthcare, disease prevention, and veterinary service.">Eegumsa fayyaa beeyladaa fi tajaajila yaalaa.</p></div>
     </div>
-
-    <!-- 3. Garment Production -->
-    <div style="border: 1px solid #e0e0e0; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-      <img src="garment.jpg" alt="Garment Production" style="width: 100%; height: 200px; object-fit: cover;">
-      <div style="padding: 16px;">
-        <span style="font-size: 12px; color: #2e7d32; font-weight: bold;">Oomisha Uffataa</span>
-        <h3 style="margin: 6px 0;">Garment Production</h3>
-        <p style="color: #444; font-size: 14px;">Dizaayinii uffataa, safara, muruufi hodhuu maashina ammayyaatiin.</p>
-      </div>
+    <div class="card">
+      <img src="garment.jpg" alt="Garment Production">
+      <div class="card-body"><h3>Garment Production</h3><p data-om="Dizaayinii, safara, muruu fi hodhaa uffataa." data-en="Apparel design, measuring, cutting, and machine sewing.">Dizaayinii, safara, muruu fi hodhaa uffataa.</p></div>
     </div>
-
-    <!-- 4. Mechanics -->
-    <div style="border: 1px solid #e0e0e0; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-      <img src="mechanics.jpg" alt="Mechanics" style="width: 100%; height: 200px; object-fit: cover;">
-      <div style="padding: 16px;">
-        <span style="font-size: 12px; color: #2e7d32; font-weight: bold;">Makaanikaa</span>
-        <h3 style="margin: 6px 0;">Mechanics</h3>
-        <p style="color: #444; font-size: 14px;">Suphaa maashinootaa, konkolaataa fi hojii teeknikaa garaagaraa.</p>
-      </div>
+    <div class="card">
+      <img src="mechanics.jpg" alt="Mechanics">
+      <div class="card-body"><h3>Mechanics</h3><p data-om="Suphaa konkolaataa fi maashinoota garaagaraa." data-en="Automotive and machinery maintenance and repair.">Suphaa konkolaataa fi maashinoota garaagaraa.</p></div>
     </div>
-
-    <!-- 5. Hardware Networking Service -->
-    <div style="border: 1px solid #e0e0e0; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-      <img src="hardware.jpg" alt="Hardware Networking Service" style="width: 100%; height: 200px; object-fit: cover;">
-      <div style="padding: 16px;">
-        <span style="font-size: 12px; color: #2e7d32; font-weight: bold;">ICT</span>
-        <h3 style="margin: 6px 0;">Hardware Networking Service</h3>
-        <p style="color: #444; font-size: 14px;">Kompiitara suphuu, networkii ijaaruu fi rakkoo teeknikaa furuu.</p>
-      </div>
+    <div class="card">
+      <img src="hardware.jpg" alt="Hardware Networking Service">
+      <div class="card-body"><h3>Hardware Networking Service</h3><p data-om="Suphaa kompiitaraa fi ijaarsa networkii." data-en="Computer maintenance, network setup, and troubleshooting.">Suphaa kompiitaraa fi ijaarsa networkii.</p></div>
     </div>
-
-    <!-- 6. Web Development & Database -->
-    <div style="border: 1px solid #e0e0e0; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08);">
-      <img src="web.jpg" alt="Web Development & Database" style="width: 100%; height: 200px; object-fit: cover;">
-      <div style="padding: 16px;">
-        <span style="font-size: 12px; color: #2e7d32; font-weight: bold;">ICT</span>
-        <h3 style="margin: 6px 0;">Web Development & Database</h3>
-        <p style="color: #444; font-size: 14px;">Weebsaayitii ijaaruu, kuusaa deetaa (database) qindeessuu fi bulchuu.</p>
-      </div>
+    <div class="card">
+      <img src="web.jpg" alt="Web Development and Database">
+      <div class="card-body"><h3>Web Development &amp; Database</h3><p data-om="Ijaarsa weebsaayitii fi bulchiinsa kuusaa deetaa." data-en="Website development and database administration.">Ijaarsa weebsaayitii fi bulchiinsa kuusaa deetaa.</p></div>
     </div>
-
+    <div class="card">
+      <img src="construction.jpg" alt="Structural Construction Work">
+      <div class="card-body"><h3>Structural Construction Work</h3><p data-om="Ijaarsa gamoo, sibiilaa fi hojiiwwan bu'uuraa." data-en="Building construction, masonry, concrete, and structural work.">Ijaarsa gamoo, sibiilaa fi hojiiwwan bu'uuraa.</p></div>
+    </div>
+    <div class="card">
+      <img src="woodwork.jpg" alt="Wood Work Technology">
+      <div class="card-body"><h3>Wood Work Technology</h3><p data-om="Hojii mukaa, meeshaalee manaa fi dizaayinii ammayyaa." data-en="Furniture making, carpentry, and modern wood design.">Hojii mukaa, meeshaalee manaa fi dizaayinii ammayyaa.</p></div>
+    </div>
+    <div class="card">
+      <img src="electrical.jpg" alt="Electrical Electronics Equipment Service">
+      <div class="card-body"><h3>Electrical Electronics Equipment Service</h3><p data-om="Suphaa fi diriirsa sarara elektirikii fi meeshaalee elektirooniksii." data-en="Electrical installation and repair of electronic equipment.">Suphaa fi diriirsa sarara elektirikii fi meeshaalee elektirooniksii.</p></div>
+    </div>
   </div>
 </section>
+
+<section id="register">
+  <h2 style="text-align:center;" data-om="Unka Galmee Barattootaa" data-en="Student Registration Form">Unka Galmee Barattootaa</h2>
+  <form onsubmit="submitForm(event)">
+    <input type="text" placeholder="Maqaa Guutuu / Full Name" required>
+    <input type="tel" placeholder="Lakkoofsa Bilbilaa / Phone Number" required>
+    <select required>
+      <option value="">-- Sagantaa Filadhu / Select Program --</option>
+      <option>Crop Production</option>
+      <option>Animal Health</option>
+      <option>Garment Production</option>
+      <option>Mechanics</option>
+      <option>Hardware Networking Service</option>
+      <option>Web Development &amp; Database</option>
+      <option>Structural Construction Work</option>
+      <option>Wood Work Technology</option>
+      <option>Electrical Electronics Equipment Service</option>
+    </select>
+    <button type="submit" class="btn" data-om="Galmee Ergi" data-en="Submit Application">Galmee Ergi</button>
+  </form>
+  <p id="msg" style="text-align:center; color:green; font-weight:bold;"></p>
+</section>
+
+<footer>
+  <p>&copy; 2009 - 2026 Gasera TVET College | Kolleejjii BLTO Gaasaraa</p>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('[data-' + lang + ']').forEach(el => {
+      el.textContent = el.getAttribute('data-' + lang);
+    });
+    document.getElementById('btn-om').classList.toggle('active', lang === 'om');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  }
+  function submitForm(e) {
+    e.preventDefault();
+    document.getElementById('msg').textContent = "Galmeen keessan milkaa'inaan ergameera! / Application submitted successfully!";
+    e.target.reset();
+  }
+</script>
+</body>
+</html>
