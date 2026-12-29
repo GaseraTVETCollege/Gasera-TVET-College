@@ -3,122 +3,202 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <base href="/Gasera-TVET-College/">
   <title>Gasera TVET</title>
   <style>
-    body { font-family: Arial, sans-serif; margin: 0; background: #f4f7f6; color: #222; }
-    header { background: #0b5345; color: #fff; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
-    .brand { display: flex; align-items: center; gap: 12px; }
-    .brand img { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; background: #fff; }
-    nav a { color: #fff; text-decoration: none; margin: 0 10px; font-weight: bold; }
-    .hero { background: #117864; color: #fff; text-align: center; padding: 50px 20px; }
-    .container { max-width: 1100px; margin: 30px auto; padding: 0 15px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-    .card { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
-    .card img { width: 100%; height: 190px; object-fit: cover; display: block; background: #e5e8e8; }
-    .card-body { padding: 15px; }
-    .news-box, .form-box { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); margin-top: 30px; }
-    .news-box img { width: 100%; max-height: 320px; object-fit: cover; border-radius: 6px; }
-    input, select, button { width: 100%; padding: 10px; margin: 8px 0 15px; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
-    button { background: #0b5345; color: #fff; border: none; font-size: 16px; cursor: pointer; }
-    footer { background: #0b5345; color: #fff; text-align: center; padding: 20px; margin-top: 40px; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+    body { background: #f0f4f3; color: #1f2933; line-height: 1.5; }
+    header { background: #064e3b; color: #fff; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.15rem; }
+    .brand img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; background: #fff; }
+    nav { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    nav a { color: #fff; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+    .lang-btns button { background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.4); padding: 5px 10px; border-radius: 4px; cursor: pointer; font-weight: 600; }
+    .lang-btns button.active { background: #fff; color: #064e3b; }
+    .hero { background: linear-gradient(135deg, #065f46, #047857); color: #fff; text-align: center; padding: 48px 20px; }
+    .hero h1 { font-size: 1.9rem; margin-bottom: 8px; }
+    .container { max-width: 1100px; margin: 28px auto; padding: 0 16px; }
+    h2 { color: #064e3b; margin-bottom: 16px; border-left: 4px solid #059669; padding-left: 10px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .card { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,0.07); }
+    .card img { width: 100%; height: 180px; object-fit: cover; display: block; background: #d1fae5; }
+    .card-body { padding: 14px; }
+    .card-body h3 { font-size: 1.05rem; margin-bottom: 4px; color: #064e3b; }
+    .box { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.07); margin-top: 28px; }
+    .box img { width: 100%; max-height: 300px; object-fit: cover; border-radius: 6px; margin-bottom: 12px; }
+    label { display: block; font-weight: 600; margin-top: 10px; }
+    input, select, .submit-btn { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #cbd5e1; border-radius: 5px; font-size: 1rem; }
+    .submit-btn { background: #064e3b; color: #fff; border: none; font-weight: 700; margin-top: 16px; cursor: pointer; }
+    footer { background: #064e3b; color: #e2e8f0; text-align: center; padding: 20px; margin-top: 36px; font-size: 0.9rem; }
+    [data-lang="en"] { display: none; }
+    body.en [data-lang="om"] { display: none; }
+    body.en [data-lang="en"] { display: block; }
+    body.en span[data-lang="en"], body.en a[data-lang="en"], body.en option[data-lang="en"] { display: inline; }
   </style>
 </head>
 <body>
 
 <header>
   <div class="brand">
-    <img src="./logo.jpg" alt="Logo" onerror="this.onerror=null;this.src='./logo.JPG';">
-    <strong>Gasera TVET</strong>
+    <img src="logo.jpg" alt="Logo" onerror="this.onerror=null;this.src='logo.JPG';">
+    <span data-lang="om">Kolleejjii Gaasaraa</span>
+    <span data-lang="en">Gasera College</span>
   </div>
   <nav>
-    <a href="#programs">Sagantaalee</a>
-    <a href="#news">Oduu</a>
-    <a href="#register">Galmee</a>
+    <a href="#depts"><span data-lang="om">Sagantaalee</span><span data-lang="en">Programs</span></a>
+    <a href="#updates"><span data-lang="om">Oduu</span><span data-lang="en">News</span></a>
+    <a href="#apply"><span data-lang="om">Galmee</span><span data-lang="en">Apply</span></a>
+    <div class="lang-btns">
+      <button id="btn-om" class="active" onclick="switchLang('om')">Afaan Oromoo</button>
+      <button id="btn-en" onclick="switchLang('en')">English</button>
+    </div>
   </nav>
 </header>
 
 <section class="hero">
-  <h1>Leenjii Ogummaa fi Kalaqaa</h1>
-  <p>Carraa hojii uumuuf leenjii qabatamaa kennina.</p>
+  <h1 data-lang="om">Ogummaan Jireenya Jijjiira</h1>
+  <h1 data-lang="en">Skills Transform Lives</h1>
+  <p data-lang="om">Leenjii qabatamaa fi kalaqaan carraa hojii uumuu.</p>
+  <p data-lang="en">Creating job opportunities through practical training and innovation.</p>
 </section>
 
-<div class="container" id="programs">
-  <h2>Sagantaalee Leenjii</h2>
-  <div class="grid">
-    <div class="card">
-      <img src="./crop.jpg" alt="Crop" onerror="this.onerror=null;this.src='./crop.JPG';">
-      <div class="card-body"><h3>Crop</h3><p>Mala qonnaa ammayyaa.</p></div>
+<main class="container">
+  <section id="depts">
+    <h2 data-lang="om">Sagantaalee Leenjii (9)</h2>
+    <h2 data-lang="en">Training Programs (9)</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="crop.jpg" alt="Crop" onerror="this.onerror=null;this.src='crop.JPG';">
+        <div class="card-body">
+          <h3>Crop Production</h3>
+          <p data-lang="om">Oomisha midhaanii fi mala qonnaa ammayyaa.</p>
+          <p data-lang="en">Crop production and modern farming techniques.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="animal.jpg" alt="Animal" onerror="this.onerror=null;this.src='animal.JPG';">
+        <div class="card-body">
+          <h3>Animal Health</h3>
+          <p data-lang="om">Eegumsa fayyaa beeyladaa fi ittisa dhukkubaa.</p>
+          <p data-lang="en">Livestock health care and disease prevention.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="garment.jpg" alt="Garment" onerror="this.onerror=null;this.src='garment.JPG';">
+        <div class="card-body">
+          <h3>Garment Production</h3>
+          <p data-lang="om">Dizaayinii uffataa, muruu fi hodhuu ammayyaa.</p>
+          <p data-lang="en">Clothing design, cutting, and modern tailoring.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="mechanics.jpg" alt="Mechanics" onerror="this.onerror=null;this.src='mechanics.JPG';">
+        <div class="card-body">
+          <h3>Mechanics</h3>
+          <p data-lang="om">Suphaa maashinootaa fi konkolaataa.</p>
+          <p data-lang="en">Machinery and automotive repair.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="hardware.jpg" alt="Hardware" onerror="this.onerror=null;this.src='hardware.JPG';">
+        <div class="card-body">
+          <h3>Hardware Networking</h3>
+          <p data-lang="om">Kompiitara suphuu fi neetworkii ijaaruu.</p>
+          <p data-lang="en">Computer maintenance and network installation.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="web.jpg" alt="Web" onerror="this.onerror=null;this.src='web.JPG';">
+        <div class="card-body">
+          <h3>Web &amp; Database</h3>
+          <p data-lang="om">Weebsaayitii ijaaruu fi kuusdeetaa bulchuu.</p>
+          <p data-lang="en">Website development and database management.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="construction.jpg" alt="Construction" onerror="this.onerror=null;this.src='construction.JPG';">
+        <div class="card-body">
+          <h3>Structural Construction</h3>
+          <p data-lang="om">Hojii ijaarsaa gamoo fi dubbisa kaartaa.</p>
+          <p data-lang="en">Building construction and blueprint reading.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="wood.jpg" alt="Wood" onerror="this.onerror=null;this.src='wood.JPG';">
+        <div class="card-body">
+          <h3>Wood Work Technology</h3>
+          <p data-lang="om">Hojii mukaa fi meeshaalee manaa tolchuu.</p>
+          <p data-lang="en">Woodworking and furniture manufacturing.</p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="electrical.jpg" alt="Electrical" onerror="this.onerror=null;this.src='electrical.JPG';">
+        <div class="card-body">
+          <h3>Electrical Electronics</h3>
+          <p data-lang="om">Meeshaalee elektirikii fi elektirooniksii suphuu.</p>
+          <p data-lang="en">Electrical and electronic equipment repair.</p>
+        </div>
+      </div>
     </div>
-    <div class="card">
-      <img src="./animal.jpg" alt="Animal" onerror="this.onerror=null;this.src='./animal.JPG';">
-      <div class="card-body"><h3>Animal</h3><p>Eegumsa fayyaa beeyladaa.</p></div>
-    </div>
-    <div class="card">
-      <img src="./garment.jpg" alt="Garment" onerror="this.onerror=null;this.src='./garment.JPG';">
-      <div class="card-body"><h3>Garment</h3><p>Dizaayinii fi hodhuu uffataa.</p></div>
-    </div>
-    <div class="card">
-      <img src="./mechanics.jpg" alt="Mechanics" onerror="this.onerror=null;this.src='./mechanics.JPG';">
-      <div class="card-body"><h3>Mechanics</h3><p>Suphaa maashinootaa fi konkolaataa.</p></div>
-    </div>
-    <div class="card">
-      <img src="./hardware.jpg" alt="Hardware" onerror="this.onerror=null;this.src='./hardware.JPG';">
-      <div class="card-body"><h3>Hardware</h3><p>Suphaa kompiitaraa fi networkii.</p></div>
-    </div>
-    <div class="card">
-      <img src="./web.jpg" alt="Web" onerror="this.onerror=null;this.src='./web.JPG';">
-      <div class="card-body"><h3>Web</h3><p>Weebsaayitii fi kuusdeetaa.</p></div>
-    </div>
-    <div class="card">
-      <img src="./construction.jpg" alt="Construction" onerror="this.onerror=null;this.src='./construction.JPG';">
-      <div class="card-body"><h3>Construction</h3><p>Hojii ijaarsaa fi kaartaa.</p></div>
-    </div>
-    <div class="card">
-      <img src="./wood.jpg" alt="Wood" onerror="this.onerror=null;this.src='./wood.JPG';">
-      <div class="card-body"><h3>Wood</h3><p>Hojii mukaa fi meeshaalee manaa.</p></div>
-    </div>
-    <div class="card">
-      <img src="./electrical.jpg" alt="Electrical" onerror="this.onerror=null;this.src='./electrical.JPG';">
-      <div class="card-body"><h3>Electrical</h3><p>Suphaa meeshaalee elektirikii.</p></div>
-    </div>
-  </div>
+  </section>
 
-  <div class="news-box" id="news">
-    <h2>Oduu Kolleejjii</h2>
-    <img src="./hojii1.jpg" alt="Oduu" onerror="this.onerror=null;this.src='./hojii1.JPG';">
-    <h3>Leenjii Dhaweessummaa</h3>
-    <p>Leenjiin dhaweessummaa qindoomina waajjiraalee aanaatiin hojjettootaaf kennameera.</p>
-  </div>
+  <section class="box" id="updates">
+    <h2 data-lang="om">Oduu fi Hojiiwwan</h2>
+    <h2 data-lang="en">News &amp; Activities</h2>
+    <img src="hojii1.jpg" alt="Training" onerror="this.onerror=null;this.src='hojii1.JPG';">
+    <h3 data-lang="om">Leenjii Dhaweessummaa</h3>
+    <h3 data-lang="en">Weaving Skills Training</h3>
+    <p data-lang="om">Qindoomina waajjiraalee aanaatiin hojjettootaaf leenjiin dhaweessummaa kennameera.</p>
+    <p data-lang="en">Practical weaving training provided to staff in collaboration with district offices.</p>
+  </section>
 
-  <div class="form-box" id="register">
-    <h2>Galmee Barattootaa</h2>
-    <form onsubmit="alert('Galmeen keessan ergameera!'); return false;">
-      <label>Maqaa Guutuu *</label>
-      <input type="text" required placeholder="Maqaa keessan barreessaa">
-      <label>Lakkoofsa Bilbilaa *</label>
+  <section class="box" id="apply">
+    <h2 data-lang="om">Galmee Barattootaa</h2>
+    <h2 data-lang="en">Student Registration</h2>
+    <form onsubmit="handleApply(event)">
+      <label><span data-lang="om">Maqaa Guutuu *</span><span data-lang="en">Full Name *</span></label>
+      <input type="text" required>
+      <label><span data-lang="om">Lakkoofsa Bilbilaa *</span><span data-lang="en">Phone Number *</span></label>
       <input type="tel" required placeholder="09...">
-      <label>Sagantaa Filadhu *</label>
+      <label><span data-lang="om">Sagantaa Filadhu *</span><span data-lang="en">Select Program *</span></label>
       <select required>
-        <option value="">-- Filadhu --</option>
-        <option>Crop</option>
-        <option>Animal</option>
-        <option>Garment</option>
+        <option value="">--</option>
+        <option>Crop Production</option>
+        <option>Animal Health</option>
+        <option>Garment Production</option>
         <option>Mechanics</option>
-        <option>Hardware</option>
-        <option>Web</option>
-        <option>Construction</option>
-        <option>Wood</option>
-        <option>Electrical</option>
+        <option>Hardware Networking</option>
+        <option>Web &amp; Database</option>
+        <option>Structural Construction</option>
+        <option>Wood Work Technology</option>
+        <option>Electrical Electronics</option>
       </select>
-      <button type="submit">Galmee Ergi</button>
+      <button type="submit" class="submit-btn">
+        <span data-lang="om">Galmee Ergi</span><span data-lang="en">Submit Application</span>
+      </button>
     </form>
-  </div>
-</div>
+  </section>
+</main>
 
 <footer>
-  <p>Bilbila: 0927301304 | gaseraTVETcollege2009@gmail.com</p>
+  <p>0927301304 | gaseraTVETcollege2009@gmail.com</p>
   <p>&copy; 2026 Gasera TVET</p>
 </footer>
+
+<script>
+  let currentLang = 'om';
+  function switchLang(lang) {
+    currentLang = lang;
+    document.body.className = lang === 'en' ? 'en' : '';
+    document.getElementById('btn-om').classList.toggle('active', lang === 'om');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  }
+  function handleApply(e) {
+    e.preventDefault();
+    alert(currentLang === 'en' ? 'Your registration has been submitted!' : 'Galmeen keessan ergameera!');
+    e.target.reset();
+  }
+</script>
 
 </body>
 </html>
