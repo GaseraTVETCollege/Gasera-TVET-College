@@ -179,14 +179,20 @@
     <a href="https://drive.google.com/drive/folders/1cUIJzldQ_AngEXR8L2QkJxcJRHf9yXUO?usp=drive_link" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:12px 24px;background:#064e3b;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;margin-top:12px;">Grade Report Sheet</a>
   </section>
 </main>
-
 <footer>
   <p>Bilbila/Phone No.0927301304 | gaseraTVETcollege2009@gmail.com</p>
   <p>&copy; 2026 Gasera TVET</p>
 </footer>
-
+<script>
 <script>
   let currentLang = 'om';
   function switchLang(lang) {
     currentLang = lang;
     document.body.className = lang === 'en' ? 'en' : '';
+    document.getElementById('btn-om').classList.toggle('active', lang === 'om');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+  }
+</script>
+
+</body>
+</html>
