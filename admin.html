@@ -6,265 +6,141 @@
 <title>Gasera TVET College — Admin</title>
 <script src="https://jsdelivr.net"></script>
 <style>
-:root{--green:#087443;--dark:#063c2b;--light:#f3faf6;--white:#fff;--border:#dcebe3;--danger:#b42318}
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:var(--light);color:#17372a}
-.hidden{display:none!important}
-.wrap{max-width:1150px;margin:auto;padding:20px}
-.box,.panel,.card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:20px;box-shadow:0 10px 30px #063c2b12}
-.login{min-height:100vh;display:grid;place-items:center;padding:20px}
-.login .box{width:min(430px,100%)}
-.logo-title{color:var(--green);font-weight:800}
-input,textarea,select{width:100%;padding:12px;margin:7px 0 14px;border:1px solid #ccdcd4;border-radius:9px;font-size:15px}
-textarea{min-height:110px;resize:vertical}
-button,.btn{padding:11px 15px;border:0;border-radius:9px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
-.primary{background:var(--green);color:#fff}
-.secondary{background:#e8f5ee;color:var(--green)}
-.danger{background:#ffeceb;color:var(--danger)}
-.top{background:var(--dark);color:#fff}
-.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
-.layout{display:grid;grid-template-columns:220px 1fr;gap:18px}
-.side button{display:block;width:100%;margin:6px 0;text-align:left;background:#fff}
-.side button:hover{background:#e8f5ee}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}
-.card img{width:100%;height:180px;object-fit:cover;border-radius:10px}
-.muted{color:#687a72}
-.error{color:#b42318;background:#fff1f0;border:1px solid #f5c2c0;padding:10px;border-radius:8px;margin-top:10px}
-.success{color:#087443;background:#edf9f2;border:1px solid #b8dfc8;padding:10px;border-radius:8px;margin-top:10px}
-.actions{display:flex;gap:7px;flex-wrap:wrap}
-.stat{text-align:center}
-.stat h2{color:var(--green);font-size:32px;margin:5px}
-hr{border:0;border-top:1px solid #e1ebe6;margin:25px 0}
+:root{--g:#087443;--d:#063c2b;--l:#f3faf6;--b:#dcebe3;--r:#b42318}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--l);color:#17372a}
+.hidden{display:none!important}.wrap{max-width:1150px;margin:auto;padding:20px}
+.box,.panel,.card{background:#fff;border:1px solid var(--b);border-radius:16px;padding:20px;box-shadow:0 10px 30px #063c2b12}
+.login{min-height:100vh;display:grid;place-items:center;padding:20px}.login .box{width:min(430px,100%)}
+input,textarea{width:100%;padding:12px;margin:7px 0 14px;border:1px solid #ccdcd4;border-radius:9px;font-size:15px}
+textarea{min-height:100px}button,.btn{padding:11px 15px;border:0;border-radius:9px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+.primary{background:var(--g);color:#fff}.secondary{background:#e8f5ee;color:var(--g)}.danger{background:#ffeceb;color:var(--r)}
+.top{background:var(--d);color:#fff}.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.layout{display:grid;grid-template-columns:220px 1fr;gap:18px}.side button{display:block;width:100%;margin:6px 0;text-align:left;background:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.card img{width:100%;height:180px;object-fit:cover;border-radius:10px}
+.error{color:var(--r);background:#fff1f0;border:1px solid #f5c2c0;padding:10px;border-radius:8px;margin-top:10px}
+.success{color:var(--g);background:#edf9f2;border:1px solid #b8dfc8;padding:10px;border-radius:8px;margin-top:10px}
+.stat{text-align:center}.stat h2{color:var(--g);font-size:32px;margin:5px}hr{border:0;border-top:1px solid #e1ebe6;margin:25px 0}
 @media(max-width:750px){.layout,.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-
-<div id="login" class="login">
-  <div class="box">
-    <h2 class="logo-title">GASERA TVET COLLEGE</h2>
-    <h1>Admin Login</h1>
-    <p class="muted">Dashboard bulchuuf email fi password keessan galchaa.</p>
-    <label>Email</label>
-    <input id="email" type="email" value="gaseraTVETcollege2009@gmail.com" placeholder="Admin email">
-    <label>Password</label>
-    <input id="pass" type="password" placeholder="Password">
-    <button id="loginBtn" class="primary" style="width:100%" onclick="login()">Seeni</button>
-    <div id="err" class="error hidden"></div>
-  </div>
-</div>
+<div id="login" class="login"><div class="box">
+  <h2 style="color:var(--g)">GASERA TVET COLLEGE</h2><h1>Admin Login</h1>
+  <label>Email</label><input id="email" type="email" value="gaseraTVETcollege2009@gmail.com">
+  <label>Password</label><input id="pass" type="password" placeholder="Password">
+  <button id="loginBtn" class="primary" style="width:100%" onclick="login()">Seeni</button>
+  <div id="err" class="error hidden"></div>
+</div></div>
 
 <div id="app" class="hidden">
-  <div class="top">
-    <div class="wrap">
-      <b>GASERA TVET COLLEGE — ADMIN DASHBOARD</b>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;">
-        <a class="btn secondary" href="LINKII_FOLDER_GRADE_SHEET_ASITTI_GALCHI" target="_blank" rel="noopener noreferrer">📊 Grade Sheets</a>
-        <a class="btn secondary" href="https://github.io" target="_blank" rel="noopener noreferrer">🌐 Website</a>
-        <button class="secondary" onclick="logout()">Logout</button>
-      </div>
+  <div class="top"><div class="wrap">
+    <b>GASERA TVET COLLEGE — ADMIN DASHBOARD</b>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="btn secondary" href="https://google.com" target="_blank" rel="noopener noreferrer">📊 Grade Sheets</a>
+      <a class="btn secondary" href="https://github.io" target="_blank" rel="noopener noreferrer">🌐 Website</a>
+      <button class="secondary" onclick="logout()">Logout</button>
     </div>
-  </div>
+  </div></div>
 
   <div class="wrap layout">
     <aside class="box side">
-      <button onclick="tab('dash')">📊 Dashboard</button>
-      <button onclick="tab('programs')">🎓 Programs</button>
-      <button onclick="tab('news')">📰 Oduu / Beeksisa</button>
-      <button onclick="tab('gallery')">🖼️ Gallery</button>
-      <button onclick="tab('resources')">📁 Resources</button>
-      <button onclick="tab('settings')">⚙️ Contact & Settings</button>
+      <button onclick="tab('dash')">📊 Dashboard</button><button onclick="tab('programs')">🎓 Programs</button>
+      <button onclick="tab('news')">📰 Oduu / Beeksisa</button><button onclick="tab('gallery')">🖼️ Gallery</button>
+      <button onclick="tab('resources')">📁 Resources</button><button onclick="tab('settings')">⚙️ Settings</button>
     </aside>
-
     <main>
-      <section id="dash" class="panel">
-        <h2>📊 Dashboard</h2>
-        <p class="muted">Website Gasera TVET College bulchuuf bakka kana irraa hojiiwwan barbaachisan hunda geggeessuu dandeessa.</p>
-        <div id="stats" class="grid"></div>
-      </section>
-
-      <section id="programs" class="panel hidden">
-        <h2>🎓 Programs</h2>
-        <label>Maqaa Program</label><input id="pt" placeholder="Fakkeenya: Animal Health">
-        <label>Ibsa Program</label><textarea id="pd" placeholder="Ibsa programii barreessi"></textarea>
-        <label>Suuraa Program</label><input id="pf" type="file" accept="image/*">
-        <button class="primary" onclick="saveProgram()">➕ Add Program</button><hr>
-        <div id="pl" class="grid"></div>
-      </section>
-
-      <section id="news" class="panel hidden">
-        <h2>📰 Oduu / Beeksisa</h2>
-        <label>Mata-duree</label><input id="nt" placeholder="Mata-duree oduu">
-        <label>Odeeffannoo</label><textarea id="nb" placeholder="Oduu ykn beeksisa barreessi"></textarea>
-        <label>Suuraa</label><input id="nf" type="file" accept="image/*">
-        <button class="primary" onclick="saveNews()">📢 Publish</button><hr>
-        <div id="nl" class="grid"></div>
-      </section>
-
-      <section id="gallery" class="panel hidden">
-        <h2>🖼️ Gallery</h2>
-        <label>Caption</label><input id="gt" placeholder="Maqaa ykn ibsa suuraa">
-        <label>Suuraa</label><input id="gf" type="file" accept="image/*">
-        <button class="primary" onclick="saveGallery()">⬆️ Upload</button><hr>
-        <div id="gl" class="grid"></div>
-      </section>
-
-      <section id="resources" class="panel hidden">
-        <h2>📁 Resources</h2>
-        <p class="muted">PDF, Word, PowerPoint, Excel fi ZIP upload gochuu dandeessa.</p>
-        <label>Maqaa Faayilaa</label><input id="rt" placeholder="Fakkeenya: Animal Health Level I">
-        <label>Faayila</label><input id="rf" type="file" accept=".pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.zip">
-        <label>Ibsa</label><textarea id="rd" placeholder="Ibsa faayilaa"></textarea>
-        <button class="primary" onclick="saveResource()">⬆️ Upload & Publish</button><hr>
-        <div id="rl" class="grid"></div>
-      </section>
-
-      <section id="settings" class="panel hidden">
-        <h2>⚙️ Contact & Settings</h2>
-        <label>Email</label><input id="email2" value="gaseraTVETcollege2009@gmail.com">
-        <label>Telegram</label><input id="telegram" value="@gaseratvetcollege">
-        <label>Bilbila 1</label><input id="phone1" value="0224620460">
-        <label>Bilbila 2</label><input id="phone2" value="0927301304">
-        <label>Website</label><input id="website" value="https://github.io">
-        <button class="primary" onclick="saveSettings()">💾 Save Settings</button>
-        <div id="settingMsg"></div>
-      </section>
+      <section id="dash" class="panel"><h2>📊 Dashboard</h2><div id="stats" class="grid"></div></section>
+      <section id="programs" class="panel hidden"><h2>🎓 Programs</h2><input id="pt" placeholder="Maqaa Program"><textarea id="pd" placeholder="Ibsa"></textarea><input id="pf" type="file" accept="image/*"><button class="primary" onclick="saveItem('programs','pt','pd','pf')">➕ Add Program</button><hr><div id="pl" class="grid"></div></section>
+      <section id="news" class="panel hidden"><h2>📰 Oduu / Beeksisa</h2><input id="nt" placeholder="Mata-duree"><textarea id="nb" placeholder="Odeeffannoo"></textarea><input id="nf" type="file" accept="image/*"><button class="primary" onclick="saveItem('news','nt','nb','nf')">📢 Publish</button><hr><div id="nl" class="grid"></div></section>
+      <section id="gallery" class="panel hidden"><h2>🖼️ Gallery</h2><input id="gt" placeholder="Caption"><input id="gf" type="file" accept="image/*"><button class="primary" onclick="saveItem('gallery','gt','','gf')">⬆️ Upload</button><hr><div id="gl" class="grid"></div></section>
+      <section id="resources" class="panel hidden"><h2>📁 Resources</h2><input id="rt" placeholder="Maqaa Faayilaa"><input id="rf" type="file" accept=".pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.zip"><textarea id="rd" placeholder="Ibsa"></textarea><button class="primary" onclick="saveRes()">⬆️ Upload</button><hr><div id="rl" class="grid"></div></section>
+      <section id="settings" class="panel hidden"><h2>⚙️ Settings</h2><input id="email2" value="gaseraTVETcollege2009@gmail.com"><input id="telegram" value="@gaseratvetcollege"><input id="phone1" value="0224620460"><input id="phone2" value="0927301304"><input id="website" value="https://github.io"><button class="primary" onclick="saveSettings()">💾 Save</button><div id="settingMsg"></div></section>
     </main>
   </div>
 </div>
+
 <script src="supabase-config.js"></script>
 <script>
-let db = null;
-const $ = id => document.getElementById(id);
+let db=null; const $=id=>document.getElementById(id);
+const esc=x=>String(x??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const showErr=m=>{const b=$('err');b.textContent=m;b.classList.remove('hidden')};
 
-function esc(x){
-  return String(x ?? '').replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
-}
-
-function showError(msg){ const b=$('err'); b.textContent=msg; b.classList.remove('hidden'); }
-function hideError(){ $('err').classList.add('hidden'); }
-
-function initSupabase(){
+function initDb(){
   try{
-    if(!window.supabase) throw new Error('Supabase library hin banamne.');
-    if(typeof SUPABASE_URL==='undefined'||typeof SUPABASE_ANON_KEY==='undefined') throw new Error('supabase-config.js ilaalaa.');
-    db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
-    return true;
-  }catch(e){ showError(e.message); return false; }
+    if(!window.supabase||typeof SUPABASE_URL==='undefined') throw new Error('Config hin argamne.');
+    db=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY); return true;
+  }catch(e){showErr(e.message);return false}
 }
 
 async function login(){
-  hideError();
-  const email=$('email').value.trim(), password=$('pass').value, btn=$('loginBtn');
-  if(!email){ showError('Email galchi.'); return; }
-  if(!password){ showError('Password galchi.'); return; }
-  if(!db && !initSupabase()) return;
-  btn.disabled=true; btn.textContent='Seenaa jira...';
+  $('err').classList.add('hidden');
+  const email=$('email').value.trim(),password=$('pass').value,btn=$('loginBtn');
+  if(!email||!password){showErr('Email fi Password galchi.');return}
+  if(!db&&!initDb())return;
+  btn.disabled=true;btn.textContent='Seenaa jira...';
   try{
-    const {data,error} = await db.auth.signInWithPassword({email,password});
-    if(error){ showError('Seenuun hin dandaʼamne: '+error.message); btn.disabled=false; btn.textContent='Seeni'; return; }
-    if(!data.session){ showError('Session hin uumamne.'); btn.disabled=false; btn.textContent='Seeni'; return; }
-    openDashboard();
-  }catch(e){ showError('Rakkoo: '+e.message); btn.disabled=false; btn.textContent='Seeni'; }
+    const{data,error}=await db.auth.signInWithPassword({email,password});
+    if(error||!data.session){showErr(error?.message||'Login hin milkoofne');btn.disabled=false;btn.textContent='Seeni';return}
+    $('login').classList.add('hidden');$('app').classList.remove('hidden');await load();
+  }catch(e){showErr(e.message);btn.disabled=false;btn.textContent='Seeni'}
 }
 
-async function openDashboard(){ $('login').classList.add('hidden'); $('app').classList.remove('hidden'); await load(); }
-async function logout(){ if(db) await db.auth.signOut(); location.reload(); }
-function tab(name){ document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden')); $(name).classList.remove('hidden'); }
+async function logout(){if(db)await db.auth.signOut();location.reload()}
+function tab(n){document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));$(n).classList.remove('hidden')}
 
-async function up(bucket,file){
-  if(!file) return '';
-  const path = Date.now() + '-' + file.name.replace(/[^a-zA-Z0-9._-]/g,'_');
-  const res = await db.storage.from(bucket).upload(path,file);
-  if(res.error) throw res.error;
+async function up(bucket,f){
+  if(!f)return '';
+  const path=Date.now()+'-'+f.name.replace(/[^a-zA-Z0-9._-]/g,'_');
+  const r=await db.storage.from(bucket).upload(path,f); if(r.error)throw r.error;
   return db.storage.from(bucket).getPublicUrl(path).data.publicUrl;
 }
 
-async function saveProgram(){
+async function saveItem(tbl,tId,dId,fId){
   try{
-    const title=$('pt').value.trim(); if(!title){ alert('Maqaa Program galchi.'); return; }
-    const image_url = await up('images', $('pf').files[0]);
-    const res = await db.from('programs').insert({title, description:$('pd').value, image_url, published:true});
-    if(res.error) throw res.error;
-    $('pt').value=''; $('pd').value=''; $('pf').value=''; alert('Program galmaaʼe.'); await load();
-  }catch(e){ alert('Dogoggora: '+e.message); }
+    const title=$(tId).value.trim(),file=$(fId).files[0];
+    if(tbl!=='gallery'&&!title)return alert('Mata-duree galchi.');
+    if(tbl==='gallery'&&!file)return alert('Suuraa filadhu.');
+    const image_url=await up('images',file);
+    const payload={title,image_url,published:true};
+    if(dId)payload[tbl==='news'?'body':'description']=$(dId).value;
+    const r=await db.from(tbl).insert(payload); if(r.error)throw r.error;
+    $(tId).value='';if(dId)$(dId).value='';$(fId).value='';alert('Milkaaʼinaan galmaaʼe!');await load();
+  }catch(e){alert('Dogoggora: '+e.message)}
 }
 
-async function saveNews(){
+async function saveRes(){
   try{
-    const title=$('nt').value.trim(); if(!title){ alert('Mata-duree galchi.'); return; }
-    const image_url = await up('images', $('nf').files[0]);
-    const res = await db.from('news').insert({title, body:$('nb').value, image_url, published:true});
-    if(res.error) throw res.error;
-    $('nt').value=''; $('nb').value=''; $('nf').value=''; alert('Oduun maxxanfame.'); await load();
-  }catch(e){ alert('Dogoggora: '+e.message); }
+    const file=$('rf').files[0];if(!file)return alert('Faayila filadhu.');
+    const file_url=await up('resources',file);
+    const r=await db.from('resources').insert({title:$('rt').value.trim()||file.name,description:$('rd').value,file_url,file_name:file.name,file_type:file.type,published:true});
+    if(r.error)throw r.error;
+    $('rt').value='';$('rd').value='';$('rf').value='';alert('Upload taʼe!');await load();
+  }catch(e){alert('Dogoggora: '+e.message)}
 }
 
-async function saveGallery(){
-  try{
-    const file=$('gf').files[0]; if(!file){ alert('Suuraa filadhu.'); return; }
-    const image_url = await up('images', file);
-    const res = await db.from('gallery').insert({title:$('gt').value, image_url, published:true});
-    if(res.error) throw res.error;
-    $('gt').value=''; $('gf').value=''; alert('Suuraan galfame.'); await load();
-  }catch(e){ alert('Dogoggora: '+e.message); }
-}
-
-async function saveResource(){
-  try{
-    const file=$('rf').files[0]; if(!file){ alert('Faayila filadhu.'); return; }
-    const title=$('rt').value.trim()||file.name;
-    const file_url = await up('resources', file);
-    const res = await db.from('resources').insert({title, description:$('rd').value, file_url, file_name:file.name, file_type:file.type, published:true});
-    if(res.error) throw res.error;
-    $('rt').value=''; $('rd').value=''; $('rf').value=''; alert('Resource upload taʼe.'); await load();
-  }catch(e){ alert('Dogoggora: '+e.message); }
-}
-
-async function del(table,id){
-  if(!confirm('Dhugumaan haqxuuf jirtaa?')) return;
-  try{ const res=await db.from(table).delete().eq('id',id); if(res.error) throw res.error; await load(); }
-  catch(e){ alert('Delete hin milkoofne: '+e.message); }
+async function del(tbl,id){
+  if(!confirm('Dhugumaan haqxuuf jirtaa?'))return;
+  const r=await db.from(tbl).delete().eq('id',id);if(!r.error)await load();
 }
 
 async function load(){
-  if(!db) return;
-  for(const [table,out] of [['programs','pl'],['news','nl'],['gallery','gl'],['resources','rl']]){
-    const res = await db.from(table).select('*').order('created_at',{ascending:false});
-    if(res.error) continue;
-    $(out).innerHTML = (res.data||[]).map(item=>`
-      <div class="card">
-        ${item.image_url?`<img src="${esc(item.image_url)}">`:''}
-        <h3>${esc(item.title)}</h3>
-        <p>${esc(item.description||item.body||item.file_name||'')}</p>
-        ${item.file_url?`<p><a class="btn secondary" href="${esc(item.file_url)}" target="_blank">📥 Open / Download</a></p>`:''}
-        <div class="actions"><button class="danger" onclick="del('${table}','${esc(item.id)}')">🗑️ Delete</button></div>
-      </div>`).join('');
+  if(!db)return;
+  for(const[t,o]of[['programs','pl'],['news','nl'],['gallery','gl'],['resources','rl']]){
+    const r=await db.from(t).select('*').order('created_at',{ascending:false});
+    if(!r.error)$(o).innerHTML=(r.data||[]).map(i=>`<div class="card">${i.image_url?`<img src="${esc(i.image_url)}">`:''}<h3>${esc(i.title)}</h3><p>${esc(i.description||i.body||i.file_name||'')}</p>${i.file_url?`<p><a class="btn secondary" href="${esc(i.file_url)}" target="_blank">📥 Open</a></p>`:''}<button class="danger" onclick="del('${t}','${esc(i.id)}')">🗑️ Delete</button></div>`).join('');
   }
-  const stats=[];
-  for(const t of ['programs','news','gallery','resources']){
-    const r = await db.from(t).select('*',{count:'exact',head:true});
-    stats.push(`<div class="card stat"><h2>${r.count??0}</h2><b>${t}</b></div>`);
-  }
-  $('stats').innerHTML = stats.join('');
+  const st=[];
+  for(const t of['programs','news','gallery','resources']){const r=await db.from(t).select('*',{count:'exact',head:true});st.push(`<div class="card stat"><h2>${r.count??0}</h2><b>${t}</b></div>`)}
+  $('stats').innerHTML=st.join('');
 }
 
 async function saveSettings(){
-  try{
-    const res = await db.from('site_settings').update({
-      email:$('email2').value.trim(), telegram:$('telegram').value.trim(),
-      phone1:$('phone1').value.trim(), phone2:$('phone2').value.trim(), website_url:$('website').value.trim()
-    }).eq('id',1);
-    if(res.error) throw res.error;
-    $('settingMsg').innerHTML = `<div class="success">✅ Settings milkaaʼinaan olkaaʼaman.</div>`;
-  }catch(e){ $('settingMsg').innerHTML = `<div class="error">${esc(e.message)}</div>`; }
+  const r=await db.from('site_settings').update({email:$('email2').value.trim(),telegram:$('telegram').value.trim(),phone1:$('phone1').value.trim(),phone2:$('phone2').value.trim(),website_url:$('website').value.trim()}).eq('id',1);
+  $('settingMsg').innerHTML=r.error?`<div class="error">${esc(r.error.message)}</div>`:`<div class="success">✅ Olkaaʼameera.</div>`;
 }
 
-$('pass').addEventListener('keydown', e=>{ if(e.key==='Enter') login(); });
-(function(){
-  if(!initSupabase()) return;
-  db.auth.getSession().then(async r=>{ if(r.data?.session) await openDashboard(); }).catch(e=>showError(e.message));
-})();
+$('pass').addEventListener('keydown',e=>{if(e.key==='Enter')login()});
+if(initDb())db.auth.getSession().then(async r=>{if(r.data?.session){$('login').classList.add('hidden');$('app').classList.remove('hidden');await load()}});
 </script>
 </body>
 </html>
