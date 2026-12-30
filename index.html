@@ -172,8 +172,8 @@
   </section>
 
   <section class="box" id="staff-portal" style="text-align:center;">
-    <h2 data-lang="om">Kutaa Inst. Leenjistootaa fi Bulchiinsaa (Staff Portal)</h2>
-    <h2 data-lang="en">Staff &amp; Grade Portal</h2>
+    <h2 data-lang="om">Unka Qabxii Leenjifamtootaa Irratti Galuu Leenjistootaan Gara Kutaa Galmee</h2>
+    <h2 data-lang="en">Trainee Assessment Grade Submission Form by Trainers to Registrar</h2>
     <p data-lang="om">Leenjistoonni ykn Instraktaroonni unkaa qabxii leenjiifamtootaa ittiin galchan, Kutaa Galmee (Registrar) fi Itti Aanaa Diinii Damee Leenjiitiif dhiyeessuuf qabduu "Grade Report Sheet" armaan gadii cuqaasaa.</p>
     <p data-lang="en">Trainers or instructors, please click the "Grade Report Sheet" button below to submit trainee assessment grades to the Registrar and the Vice Dean of Training.</p>
     <a href="https://drive.google.com/drive/folders/1cUIJzldQ_AngEXR8L2QkJxcJRHf9yXUO?usp=drive_link" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:12px 24px;background:#064e3b;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold;margin-top:12px;">Grade Report Sheet</a>
@@ -184,15 +184,12 @@
   <p>&copy; 2026 Gasera TVET</p>
 </footer>
 <script>
-<script>
-  let currentLang = 'om';
-  function switchLang(lang) {
-    currentLang = lang;
-    document.body.className = lang === 'en' ? 'en' : '';
-    document.getElementById('btn-om').classList.toggle('active', lang === 'om');
-    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
-  }
+function switchLang(lang) {
+  document.body.className = (lang === 'en') ? 'en' : '';
+  document.getElementById('btn-om').classList.toggle('active', lang === 'om');
+  document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+}
 </script>
-
 </body>
 </html>
+
